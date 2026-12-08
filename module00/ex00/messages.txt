@@ -1,0 +1,57 @@
+MESSAGE 1
+- Tool used:Google Gemini
+- Original prompt: write me an email for my boss       
+                                                      ----------------------------------------------                  
+- Result:   Hi [Boss's Name],I am writing to [state the main purpose of your email, e.g., provide a quick update on the project / request a brief meeting / share my availability].        [Include 1-2 short paragraphs with the key details, context, or next steps.]Please let me know if you have any questions or if you'd like to discuss this further. Best regards,Rama --------------------------------------------              
+- Improved prompt:ask Marek, My manager, how Lumio's move to Magrathea will work (exact date and
+time, what everyone has to prepare, what is covered…); I am project manager at Lumio and I am  in charge of launching the AUBE range of lamps for the client Bazar Betelgeuse, a chain of 35 shops, planned in 6 weeks. Nothing is going to plan           
+ 
+- Result: Hi Marek, Could you share the logistics for Lumio's upcoming move to Magrathea? Specifically, I would appreciate details on:1. The exact date and time of the move2. What each team member needs to prepare beforehand3. What costs, equipment, or relocation logistics are covered by LumioWith the AUBE lamp launch for Bazar Betelgeuse (across all 35 shops) scheduled in 6 weeks and currently facing several setbacks, having clear visibility into the move timeline will help me plan around any disruptions and keep the launch on track.Thanks,Rama
+-----------------------------------------------------------------------
+- What made the difference: in first response it does not give me what I exactly want and I need to edit a lot to get what I want Unlike when I give it  more details I can send the email without editing     
+ **************************************************************************                      
+  MESSAGE 2
+- Tool used:Google Gemini
+- Original prompt: give me dinner idea.
+- Result:    quick dinner ideas: -garlic butter chicken & rice: pan-sear diced chicken with garlic, butter, and paprika; serve over rice with salad. -creamy tomato pasta: simmer crushed tomatoes, garlic, herbs, and a splash of cream; toss with pasta and spinach.-shawarma bowls: crispy spiced chicken or beef over rice or pita with tahini, pickles, and tomato. *sheet-pan salmon: bake salmon, broccoli, and cubed potatoes at 200°c (400°f) for ~20 minutes. -red lentil soup: simmer red lentils, onion, garlic, cumin, and broth for 20 minutes, then blend.
+---------------------------------------------------------------------
+- Improved prompt:give me  dinner idea a meal for your household of 4, including 2 children, quick to make between two moving
+boxes.
+- Result: Here is a fast, kid-friendly dinner idea tailored for your household of four (two adults and two children aged 9 and 6) while packing up your rented flat in Light City, Ursa Minor Beta for your move to Magrathea in five weeks:
+
+### **One-Pan Cheesy Chicken & Veggie Quesadillas**
+
+* **Prep & Cook Time:** ~20 minutes total
+* **Servings:** 4 (2 adults + 2 kids aged 9 and 6)
+* **Why It Works Between Moving Boxes:** Everything cooks in a single skillet or pan, requires minimal chopping or prep tools, can be eaten by hand without messy silverware, and appeals easily to younger kids while still feeling hearty for adults.
+
+#### **Ingredients**
+
+* 4–6 large flour tortillas (or flatbreads)
+* 2 cups shredded cooked chicken (rotisserie or leftover cooked chicken works great)
+* 1.5–2 cups shredded mild cheese (such as cheddar or mozzarella)
+* 1 cup finely diced bell peppers or corn (optional, mild flavor)
+* 1 tbsp olive oil or butter for the pan
+* Simple sides/dips: salsa, plain yogurt, or sour cream on the side (keep spicy sauces separate)
+
+#### **Quick Steps**
+
+1. **Assemble:** Lay a tortilla flat, sprinkle cheese on half, add chicken and mild veggies, top with a little more cheese, and fold it over.
+2. **Toast:** Heat a splash of oil or butter in a large skillet over medium heat. Cook each quesadilla for 2–3 minutes per side until golden and melted.
+3. **Slice & Serve:** Cut into wedges, pack or set out on a single large platter with a small bowl of mild dip, and keep cleanup to one pan and a cutting board.
+
+-------------------------------------------------------------------------------------------
+
+- What made the difference: it is completely differant , it give me very custamized  Recipe based on the persons number and what is sutable for us
+*********************************************************************************************************
+ MESSAGE 3
+- Tool used:Google Gemini
+- Original prompt:explain pensions
+- Result:A pension is a financial arrangement that provides a person with regular income after they stop working full-time—typically in retirement. Think of it as a "paycheck in retirement" funded while someone is working so they still have money to cover living expenses later in life.
+--------------------------------------------------------------------
+- Improved prompt:if  want to explain pensions simply to your 9-year-old, who is asking you why their grandmother
+doesn't work any more.
+- Result:Imagine a piggy bank—except this one is like a big treasure chest that Grandma and her workplace helped fill up over many years of working. When people work for a long time, a little bit of money is set aside for their future so they can rest when they get older.
+Now that Grandma has retired, she doesn't have to go to a job every day anymore. Instead, her pension gives her regular money—like a helpful allowance—to pay for her groceries, home, and fun things she enjoys. She already earned her rest by working hard for years!
+-------------------------------------------------------------
+- What made the difference: it explain the pensions in the way so I can explain it in an imaginative way that a child can grasp much better than the initial answer.

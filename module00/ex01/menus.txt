@@ -1,0 +1,47 @@
+FOOD SPOTTED IN THE FRIDGE
+- Deli meats
+- Spreadable cheese
+- Shredded carrots
+- Leafy greens
+- Cherry tomatoes
+- Mustard / mayo
+- Eggs
+- Red bell pepper
+- Strawberries / fruit
+- Yogurt / dressing
+
+SHOPPING LIST
+Aisle: Bakery & Bread
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Flatbreads / wraps (nut-free) | 2.50 |
+| Nut-free sandwich bread / rolls | 2.20 |
+
+Aisle: Pantry & Grains
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Rice (1 kg) | 2.00 |
+| Pasta (500 g) | 1.50 |
+| Olive oil / cooking oil (nut-free) | 5.00 |
+| Tomato sauce / passata (nut-free) | 2.00 |
+
+Aisle: Meat & Poultry
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Chicken breast / tenders (1.5 kg) | 9.50 |
+
+Aisle: Dairy & Refrigerated
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Shredded mozzarella / cheddar cheese | 6.00 |
+| Plain yogurt (for nut-free dressing/dip) | 2.00 |
+
+Aisle: Produce
+| Item | Estimated price (JOD) |
+|------|-----------------------|
+| Cucumbers | 1.20 |
+| Lemons | 1.00 |
+| Fresh herbs (parsley/cilantro, nut-free) | 1.00 |
+| Bananas / apples for kids | 3.00 |
+
+Total: 39.40 JOD

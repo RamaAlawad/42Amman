@@ -1,0 +1,22 @@
+1. NOTICE PERIOD IN THE LEASE
+Three (3) months for notice given by the tenant (Article 6.1).
+
+2. REDUCED NOTICE PERIOD
+Possible: yes
+Reason(s): The tenant is being relocated by their employer (Lumio is relocating its offices from Light City, Ursa Minor Beta to Magrathea, and the tenant is relocating with their job in 5 weeks), and the rented home is located in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the appendix. (Must state the reason(s) in the notice letter and provide proof when sending the letter.)
+Article(s) of the Housing Code: Article L-213 (specifically 1° and 2°, along with the Appendix listing Light City (Ursa Minor Beta) as a high-demand rental area).
+
+3. EARLIEST DEPARTURE
+Letter sent: today
+Estimated receipt by the landlord: in days — The provided texts do not specify a fixed number of days for delivery/receipt (Article L-214 states notice is given by recorded delivery with acknowledgement of receipt, bailiff's notice, or hand delivery against a signed receipt, and the notice period starts on the day the landlord RECEIVES the notice letter).
+Earliest possible departure: in 1 month from the day the landlord receives the notice letter (under Article L-213, the notice period is reduced to one month, and under Article L-215, the tenant only owes rent and charges for the duration of the notice period unless a new tenant occupies the home earlier with the landlord's agreement).
+Compatible with the move in 5 weeks: yes
+Explanation: Under Article L-213, the notice period is reduced from three months to one month (about 4 weeks, depending on exact receipt date), provided the tenant states the reason in the notice letter and includes proof when sending it. Because 1 month is shorter than the 5-week timeline—and Article L-214/L-215 tie the notice period to receipt by the landlord and rent/charges only for the notice period—it is compatible with moving in 5 weeks, subject to timely delivery/receipt and providing proof of relocation.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 — Method of payment | Requires the tenant to pay the rent exclusively by direct debit from their bank account | Article L-220 (a) |
+| Article 4.2 — Late payment | Any late payment automatically incurs a penalty equal to 10% of the rent per week of delay | Article L-220 (b) |
+| Article 7.3 — Insurance | Requires the tenant to insure the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings | Article L-220 (d) |
+| Article 7.5 — Pets | Keeping any pet whatsoever in the home is strictly forbidden | Article L-220 (c) (except for species classified as dangerous, in particular the Ravenous Bugblatter Beast of Traal) |
