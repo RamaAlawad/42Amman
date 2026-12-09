@@ -1,0 +1,8 @@
+benefits.txt
+
+| Benefit | Organisation | Main conditions | Portal section |
+|---------|--------------|-----------------|----------------|
+| Work Mobility Pass | Galactic Housing Fund | Employee of a private company with at least 10 employees (40 here) moving for work reasons (headquarters transfer); new home >70 km away or on another planet (Light City on Ursa Minor Beta to Magrathea); apply before paying any moving costs (up to €1,500). | §1 |
+| Towel Grant (interplanetary settling-in grant) | Galactic Mobility Office | Household moves main residence to another planet (Ursa Minor Beta to Magrathea); annual household income below €60,000; apply within 3 months of moving in (€800 + starter kit with a towel). | §4 |
+| Moving costs deduction | Galactic Tax Administration | Employee moves due to change of workplace; choose actual expenses deduction instead of standard 10% allowance; keep receipts (worth it only if actual expenses exceed the 10% allowance). | §5 |
+| Employer contribution | Your employer | Employee affected by relocation or transfer of headquarters; depends on applicable company or collective agreement (check with HR). | §6 |
